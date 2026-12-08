@@ -1,0 +1,37 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "custom:amethyst_god_apple"
+    },
+    "tags": [ "crafting_table" ],
+    "pattern": [
+      "GAG",
+      "A#A",
+      "GAG"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:gold_block"
+      },
+      "A": {
+        "item": "minecraft:amethyst_shard"
+      },
+      "#": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:amethyst_shard"
+      },
+      {
+        "item": "minecraft:golden_apple"
+      }
+    ],
+    "result": {
+      "item": "minecraft:enchanted_golden_apple",
+      "count": 1
+    }
+  }
+}
