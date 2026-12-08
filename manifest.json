@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Amethyst God Apple Recipe",
+    "description": "Craft an Enchanted Golden Apple using Amethyst Shards, Gold Blocks, and a Golden Apple.",
+    "uuid": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+    "version":,
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "description": "Custom God Apple Recipe Data",
+      "type": "data",
+      "uuid": "9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d",
+      "version": [1, 0, 0]
+    }
+  ]
+}
