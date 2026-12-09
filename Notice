@@ -1,0 +1,34 @@
+
+This project is an unofficial Minecraft Bedrock Edition add-on/mod created by [Your Name / Handle].
+Original repository: [Link to your GitHub repo]
+
+ATTRIBUTION REQUIREMENTS:
+1. Code & Behavior Packs (scripts, functions, JSON definitions): Licensed under Apache License 2.0 (see LICENSE). You must retain this NOTICE file and all copyright notices in any redistribution or derivative work.
+2. Assets & Resource Packs (textures, 3D models, UI, audio, animations): Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) (see ASSETS-LICENSE.md).
+
+REQUIRED CREDIT FOR MODPACKS, FORKS & SHOWCASES:
+If you include this add-on in a modpack, fork this repository, or showcase/redistribute modified versions, please provide visible credit in your README.md, pack description, or video credits using:
+"Created by [Your Name / Handle] - [Link to your GitHub repo or CurseForge/MCPEDL page]"
+
+DISCLAIMER:
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+Use code with caution.
+
+Matching Snippet for Your README.md
+
+(Paste this at the bottom of your README.md so anyone browsing your GitHub page sees the rules immediately):
+markdown
+## License & Credits
+
+* **Behavior Pack & Scripts (Code):** Licensed under the [Apache License 2.0](LICENSE).
+* **Resource Pack (Textures, Models & Audio):** Licensed under [CC BY 4.0](ASSETS-LICENSE.md).
+
+### How to Credit
+If you fork this repository, use parts of this add-on in your own Minecraft Bedrock project, or feature it in a modpack/showcase, please include credit in your `README.md` or pack description:
+> **[Your Add-on Name]** by **[Your Name / Handle]** ([GitHub Repository](https://github.com))
+
+*Disclaimer: This is an unofficial community add-on for Minecraft Bedrock Edition and is not affiliated with Mojang Studios or Microsoft.*
+Use code with caution.
+(Tip: Including the official Mojang disclaimer at the bottom keeps your repository compliant with the Minecraft Usage Guidelines for community-made mods and add-ons.)
+If you tell me your creator handle and whether you want to block people from monetizing your add-on/assets (for example, on paid servers or paywalled links), I can adjust the license text to CC BY-NC 4.0 for you.
+AI responses may include mistakes. Learn more
